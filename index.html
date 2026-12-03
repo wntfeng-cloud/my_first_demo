@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>冯文涛 · 学习主页</title>
+<style>
+  :root{
+    --bg:#fbf8f3;
+    --card:#ffffff;
+    --ink:#2f2b26;
+    --muted:#8c8479;
+    --line:#ece5da;
+    --accent:#c96f4a;
+    --accent-soft:#f6e6dc;
+    --sage:#7d9b84;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:0 24px 80px;}
+
+  /* ---------- Hero ---------- */
+  header{
+    padding:72px 0 48px;
+    border-bottom:1px solid var(--line);
+    margin-bottom:52px;
+  }
+  .eyebrow{
+    font-size:13px;
+    letter-spacing:.18em;
+    color:var(--accent);
+    text-transform:uppercase;
+    margin-bottom:18px;
+  }
+  h1{
+    font-size:clamp(34px,6vw,52px);
+    font-weight:700;
+    letter-spacing:-.02em;
+    line-height:1.2;
+  }
+  .subtitle{
+    font-size:17px;
+    color:var(--muted);
+    margin-top:14px;
+  }
+  .bio{
+    margin-top:26px;
+    font-size:16px;
+    color:#4a453d;
+    max-width:46em;
+  }
+
+  /* ---------- Section ---------- */
+  section{margin-bottom:56px;}
+  .sec-head{
+    display:flex;
+    align-items:baseline;
+    gap:12px;
+    margin-bottom:22px;
+  }
+  h2{
+    font-size:20px;
+    font-weight:600;
+    letter-spacing:-.01em;
+  }
+  .en{
+    font-size:12px;
+    color:#b3aa9d;
+    letter-spacing:.1em;
+    text-transform:uppercase;
+  }
+
+  /* ---------- Course cards ---------- */
+  .grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:14px;
+  }
+  .card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:20px 22px;
+    transition:transform .18s ease, box-shadow .18s ease;
+  }
+  .card:hover{
+    transform:translateY(-2px);
+    box-shadow:0 8px 24px rgba(47,43,38,.07);
+  }
+  .card h3{
+    font-size:15px;
+    font-weight:600;
+    margin-bottom:6px;
+  }
+  .card p{
+    font-size:13.5px;
+    color:var(--muted);
+    line-height:1.65;
+  }
+
+  /* ---------- Timeline ---------- */
+  .timeline{list-style:none;position:relative;padding-left:22px;}
+  .timeline::before{
+    content:"";
+    position:absolute;
+    left:5px;top:8px;bottom:8px;
+    width:1px;background:var(--line);
+  }
+  .timeline li{position:relative;padding:0 0 22px 0;}
+  .timeline li:last-child{padding-bottom:0;}
+  .timeline li::before{
+    content:"";
+    position:absolute;
+    left:-21px;top:9px;
+    width:9px;height:9px;
+    border-radius:50%;
+    background:var(--card);
+    border:2px solid var(--sage);
+  }
+  .when{
+    font-size:12.5px;
+    color:var(--accent);
+    letter-spacing:.06em;
+  }
+  .what{font-size:15px;}
+  .what span{color:var(--muted);font-size:14px;}
+
+  /* ---------- Quote ---------- */
+  .note{
+    background:var(--accent-soft);
+    border-radius:14px;
+    padding:24px 26px;
+    font-size:15px;
+    color:#7a4a33;
+    border-left:3px solid var(--accent);
+  }
+
+  footer{
+    border-top:1px solid var(--line);
+    padding-top:26px;
+    font-size:13px;
+    color:var(--muted);
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:10px;
+  }
+  footer a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line);}
+  footer a:hover{color:var(--accent);border-color:var(--accent);}
+
+  @media(max-width:560px){
+    header{padding:48px 0 36px;}
+    .wrap{padding:0 20px 60px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="eyebrow">Learning Profile</div>
+    <h1>冯文涛</h1>
+    <p class="subtitle">学前教育专业 · 2024 级 ｜ 铜仁学院</p>
+    <p class="bio">
+      在读学前教育，喜欢把课堂上学到的东西整理成能看懂、能用上的笔记。
+      这个页面用来记录我在学什么、做到哪一步，也算是我和 GitHub 的第一次正式见面。
+    </p>
+  </header>
+
+  <section>
+    <div class="sec-head">
+      <h2>正在学什么</h2>
+      <span class="en">Courses</span>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <h3>学前教育学</h3>
+        <p>学前教育的基本原理、发展脉络与教育目标。</p>
+      </div>
+      <div class="card">
+        <h3>幼儿卫生与保健</h3>
+        <p>常见传染病、营养需求、意外伤害与急救处理。</p>
+      </div>
+      <div class="card">
+        <h3>儿童心理发展</h3>
+        <p>各年龄段认知、语言与社会性发展的规律。</p>
+      </div>
+      <div class="card">
+        <h3>教育活动设计</h3>
+        <p>语言、艺术、健康领域活动的目标设定与教案编写。</p>
+      </div>
+      <div class="card">
+        <h3>环境创设</h3>
+        <p>主题墙、区角规划与幼儿园空间的可视化设计。</p>
+      </div>
+      <div class="card">
+        <h3>教资备考</h3>
+        <p>综合素质、保教知识与能力的系统梳理与刷题。</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <h2>最近的进度</h2>
+      <span class="en">Timeline</span>
+    </div>
+    <ul class="timeline">
+      <li>
+        <div class="when">2026 · 12</div>
+        <div class="what">第一次把页面托管到 GitHub <span>— 从本地文件到公开网址</span></div>
+      </li>
+      <li>
+        <div class="when">2026 · 11</div>
+        <div class="what">整理教案与教学素材 <span>— 语言活动、故事教学、绘本阅读</span></div>
+      </li>
+      <li>
+        <div class="when">2026 · 10</div>
+        <div class="what">教资笔试知识点复盘 <span>— 思政、心理学、保教知识</span></div>
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="note">
+      这个页面本身就是一次练习：写文件 → 提交 → 推送 → 自动部署上线。
+      以后每次改动，网站都会跟着更新。
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 冯文涛</span>
+    <span>托管于 <a href="https://pages.github.com/">GitHub Pages</a></span>
+  </footer>
+
+</div>
+</body>
+</html>
