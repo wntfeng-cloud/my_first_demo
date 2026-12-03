@@ -15,6 +15,7 @@
 .
 ├── index.html   # 主页（全部样式内联在文件里）
 ├── slides/      # 课件 PPT 原文件（可下载，需用 WPS/PowerPoint 打开）
+├── assets/      # 主页二维码等静态资源
 └── README.md
 ```
 

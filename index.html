@@ -141,6 +141,49 @@
     border-left:3px solid var(--accent);
   }
 
+  /* ---------- Slides list ---------- */
+  .slides-list{
+    list-style:none;
+    display:grid;
+    gap:10px;
+  }
+  .slides-list li{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:12px;
+  }
+  .slides-list a{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:12px;
+    padding:15px 18px;
+    color:var(--ink);
+    text-decoration:none;
+    font-size:14.5px;
+  }
+  .slides-list a:hover{background:#faf5ee;}
+  .slides-list a::after{
+    content:"下载 ↓";
+    font-size:12px;
+    color:var(--muted);
+    flex-shrink:0;
+  }
+  .slides-note{font-size:13px;color:var(--muted);margin-top:12px;}
+
+  /* ---------- QR block ---------- */
+  .qr-block{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:20px 22px;
+  }
+  .qr-block img{width:96px;height:96px;border-radius:8px;}
+  .qr-block p{font-size:14px;color:var(--muted);}
+
   footer{
     border-top:1px solid var(--line);
     padding-top:26px;
@@ -232,10 +275,37 @@
   </section>
 
   <section>
+    <div class="sec-head">
+      <h2>课件资料</h2>
+      <span class="en">Slides</span>
+    </div>
+    <ul class="slides-list">
+      <li><a href="slides/AI赋能幼儿园教学设计_课堂PPT.pptx">AI赋能幼儿园教学设计_课堂PPT</a></li>
+      <li><a href="slides/35-冯文涛.pptx">35-冯文涛</a></li>
+      <li><a href="slides/德国学前教育政策的发展史.pptx">德国学前教育政策的发展史</a></li>
+      <li><a href="slides/安全教育与主题教育.pptx">安全教育与主题教育</a></li>
+      <li><a href="slides/大学大一新生生涯发展展示.pptx">大学大一新生生涯发展展示</a></li>
+      <li><a href="slides/个人品德的政治实践报告.pptx">个人品德的政治实践报告</a></li>
+      <li><a href="slides/解忧1号铺.pptx">解忧1号铺</a></li>
+      <li><a href="slides/演示文稿ugi.pptx">演示文稿ugi</a></li>
+      <li><a href="slides/动物们的野菜大冒险.pptx">动物们的野菜大冒险</a></li>
+      <li><a href="slides/秋天的怀念.pptx">秋天的怀念</a></li>
+      <li><a href="slides/第一组备课《谷风》2.0.pptx">第一组备课《谷风》2.0</a></li>
+      <li><a href="slides/贵州-多彩山地魅力黔贵.pptx">贵州-多彩山地魅力黔贵</a></li>
+    </ul>
+    <p class="slides-note">PPT 为原文件，下载后用 WPS 或 PowerPoint 打开；网页里不能直接翻页。</p>
+  </section>
+
+  <section>
     <div class="note">
       这个页面本身就是一次练习：写文件 → 提交 → 推送 → 自动部署上线。
       以后每次改动，网站都会跟着更新。
     </div>
+  </section>
+
+  <section class="qr-block">
+    <img src="assets/qr-code.png" alt="主页访问二维码">
+    <p>扫码在手机上打开这个主页。</p>
   </section>
 
   <footer>
